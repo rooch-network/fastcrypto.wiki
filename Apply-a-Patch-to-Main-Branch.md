@@ -1,4 +1,4 @@
-The main branch is synced with the newest commit from upstream. It could be replaced with a patch, or with a [patch-creates](https://doc.rust-lang.org/cargo/reference/overriding-dependencies.html) package (WIP).
+The main branch is synced with the newest commit from upstream. It could be replaced with a Git patch, or with a Rust [patch-creates](https://doc.rust-lang.org/cargo/reference/overriding-dependencies.html) package (WIP).
 
 # Generate a Patch 
 
